@@ -1,6 +1,6 @@
 {
   "name": "monkeytype-cc-extension",
-  "version": "6.0.0",
+  "version": "6.1.0",
   "description": "An unofficial browser extension that displays the layout of CharaChorder input devices on Monkeytype.",
   "main": "index.js",
   "scripts": {

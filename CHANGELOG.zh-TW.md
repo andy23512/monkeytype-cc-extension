@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) | 繁體中文 | [日本語](CHANGELOG.ja.md)
 
+## [6.1](https://github.com/andy23512/monkeytype-cc-extension/releases/tag/6.1)
+
+- 選項頁與佈局上的說明泡泡新增繁體中文與日文
+- 選項頁新增語言選單（預設跟隨瀏覽器的語言）
+- 擴充功能的名稱與說明支援在地化
+
 ## [6.0](https://github.com/andy23512/monkeytype-cc-extension/releases/tag/6.0)
 
 - 支援 CharaChorder Lite 佈局
