@@ -12,11 +12,13 @@ export const SNAPSHOT = path.join(here, "snapshot", "monkeytype.html");
 export const OVERLAY_ROOT = "#monkeytype-cc-extension-root";
 
 // The adapter these E2E tests exercise lives in src/site-config.ts. Monkeytype
-// marks the word being typed with `.word.active` and strips the class off each
-// `<letter>` as it is consumed, so the still-classless letters are what is
-// left to type. Kept in sync with the adapter by hand.
+// marks the word being typed with `.word.active` and gives each `<letter>` a
+// class as it is consumed, so the letters still without one (no `class`
+// attribute in older markup, `class=""` in current markup) are what is left to
+// type. Kept in sync with the adapter by hand.
 export const ACTIVE_WORD_SELECTOR = "div.word.active";
-export const REMAINING_LETTER_SELECTOR = "letter:not([class])";
+export const REMAINING_LETTER_SELECTOR =
+  'letter:not([class]), letter[class=""]';
 
 /**
  * Launches Chromium with the built extension loaded, and does not return until
@@ -127,6 +129,16 @@ export async function replaySnapshot(context) {
     }
     return route.continue();
   });
+  // The recorded page also carries the site's ad loader (Intergient/Raptive
+  // `ramp.js`) from another host. With the site's own scripts blocked above it
+  // throws on startup ("Cannot set properties of undefined (setting
+  // 'loadCoreJS')"), which the suite would report as a page error even though
+  // it has nothing to do with the extension. Nothing here needs ads, so block
+  // that host. It is a different host from the route above, so it does not hit
+  // the single-handler trap described in the comment on this function.
+  await context.route("https://cdn.intergient.com/**", (route) =>
+    route.abort(),
+  );
 }
 
 /**

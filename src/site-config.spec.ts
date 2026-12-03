@@ -30,6 +30,36 @@ describe("monkeytype readNextText", () => {
     expect(readNextText()).toBe("the");
   });
 
+  it("treats a letter with an empty class attribute as not typed yet", () => {
+    render(
+      '<div class="word active"><letter class="" data-ui-state="untyped" data-char="b">b</letter>' +
+        '<letter class="" data-ui-state="untyped" data-char="u">u</letter></div>'
+    );
+    expect(readNextText()).toBe("bu");
+  });
+
+  it("reads only the untyped letters when typed ones have a class and the rest have an empty one", () => {
+    render(
+      '<div class="word active"><letter class="correct">b</letter><letter class="correct">u</letter>' +
+        '<letter class="">t</letter></div>'
+    );
+    expect(readNextText()).toBe("t");
+  });
+
+  it("still reads letters that have no class attribute at all", () => {
+    render(
+      '<div class="word active"><letter class="correct">b</letter><letter>u</letter><letter class="">t</letter></div>'
+    );
+    expect(readNextText()).toBe("ut");
+  });
+
+  it("falls back to a space when every letter of the active word has a class", () => {
+    render(
+      '<div class="word active"><letter class="correct">b</letter><letter class="incorrect">u</letter></div>'
+    );
+    expect(readNextText()).toBe(" ");
+  });
+
   it("falls back to a space once the active word is fully typed", () => {
     render(
       '<div class="word active"><letter class="correct">t</letter><letter class="correct">o</letter></div>'
