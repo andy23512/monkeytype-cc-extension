@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) | 繁體中文 | [日本語](CHANGELOG.ja.md)
 
+## [6.2](https://github.com/andy23512/monkeytype-cc-extension/releases/tag/6.2)
+
+- 修正 Monkeytype 上沒有點亮下一個字的按鍵、而是點亮空白鍵的問題
+
 ## [6.1](https://github.com/andy23512/monkeytype-cc-extension/releases/tag/6.1)
 
 - 選項頁與佈局上的說明泡泡新增繁體中文與日文

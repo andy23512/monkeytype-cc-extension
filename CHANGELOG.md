@@ -2,6 +2,10 @@
 
 English | [繁體中文](CHANGELOG.zh-TW.md) | [日本語](CHANGELOG.ja.md)
 
+## [6.2](https://github.com/andy23512/monkeytype-cc-extension/releases/tag/6.2)
+
+- Fix the next character not being highlighted on Monkeytype (the space key was highlighted instead)
+
 ## [6.1](https://github.com/andy23512/monkeytype-cc-extension/releases/tag/6.1)
 
 - Add Traditional Chinese and Japanese to the options page and the help popover on the layout

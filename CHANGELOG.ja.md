@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) | [繁體中文](CHANGELOG.zh-TW.md) | 日本語
 
+## [6.2](https://github.com/andy23512/monkeytype-cc-extension/releases/tag/6.2)
+
+- Monkeytype で次の文字のキーがハイライトされず、代わりにスペースキーがハイライトされる問題を修正
+
 ## [6.1](https://github.com/andy23512/monkeytype-cc-extension/releases/tag/6.1)
 
 - オプションページとレイアウト上のヘルプポップオーバーを繁体字中国語と日本語に対応

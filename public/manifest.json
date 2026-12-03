@@ -5,7 +5,7 @@
   "name": "__MSG_extName__",
   "short_name": "__MSG_extShortName__",
   "description": "__MSG_extDescription__",
-  "version": "6.1",
+  "version": "6.2",
   "browser_specific_settings": {
     "gecko": {
       "id": "@monkeytype-cc-extension.andy23512",
