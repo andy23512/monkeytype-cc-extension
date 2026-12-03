@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Monkeytype CC Extension",
+    "description": "Name of the extension. The product names are kept as they are in every language."
+  },
+  "extShortName": {
+    "message": "MT CC Ext",
+    "description": "Short name of the extension."
+  },
+  "extDescription": {
+    "message": "An unofficial browser extension for showing layout of CharaChorder input devices on Monkeytype",
+    "description": "Description of the extension (the store listing text is pasted from README separately)."
+  },
+  "actionTitle": {
+    "message": "Open Options",
+    "description": "Tooltip of the toolbar icon."
+  }
+}
